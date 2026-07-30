@@ -1,0 +1,26 @@
+2026-06-21 11:58:22,133 | INFO | ============================================================
+2026-06-21 11:58:22,133 | INFO | OMEGA SENTRY LOGGING MODULE INITIALIZED
+2026-06-21 11:58:31,485 | INFO | Heard: omega start
+2026-06-21 11:58:31,485 | INFO | WAKE WORD TRIGGERED. EXECUTING IGNITION BATCH FILE.
+2026-06-21 11:58:31,485 | ERROR | Batch file missing.
+2026-06-21 12:01:06,777 | INFO | ============================================================
+2026-06-21 12:01:06,777 | INFO | OMEGA SENTRY LOGGING MODULE INITIALIZED
+2026-06-21 12:01:12,955 | INFO | Heard: omega
+2026-06-21 12:01:29,413 | INFO | Heard: omega start
+2026-06-21 12:01:29,413 | INFO | WAKE WORD TRIGGERED. EXECUTING IGNITION BATCH FILE.
+2026-06-21 12:01:29,413 | ERROR | Batch file missing.
+2026-06-21 12:02:27,908 | WARNING | Manual shutdown triggered via KeyboardInterrupt.
+2026-06-21 12:02:50,057 | INFO | ============================================================
+2026-06-21 12:02:50,057 | INFO | OMEGA SENTRY LOGGING MODULE INITIALIZED
+2026-06-21 12:02:57,768 | INFO | Heard: nahin sunega
+2026-06-21 12:03:02,818 | INFO | Heard: omega
+2026-06-21 12:03:08,033 | INFO | Heard: omega start
+2026-06-21 12:03:08,034 | INFO | WAKE WORD TRIGGERED. EXECUTING IGNITION BATCH FILE.
+2026-06-21 12:03:08,034 | ERROR | Batch file missing.
+2026-06-21 12:04:59,074 | WARNING | Manual shutdown triggered via KeyboardInterrupt.
+2026-06-21 12:22:26,663 | INFO | ============================================================
+2026-06-21 12:22:26,663 | INFO | OMEGA SENTRY LOGGING MODULE INITIALIZED
+2026-06-21 12:22:33,794 | INFO | Heard: wake up omega
+2026-06-21 12:22:33,794 | INFO | WAKE WORD TRIGGERED. EXECUTING IGNITION BATCH FILE.
+2026-06-21 12:22:33,805 | INFO | Batch file launched successfully.
+2026-06-21 13:23:52,090 | WARNING | Manual shutdown triggered via KeyboardInterrupt.

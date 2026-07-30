@@ -1,0 +1,107 @@
+{
+  "name": "Omega_Assistant",
+  "productName": "OMEGA Matrix",
+  "version": "1.0.0",
+  "description": "Level 4 Apex Sovereign Intellect Desktop Interface",
+  "author": "Architect Daksh Jain",
+  "private": true,
+  "type": "module",
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "vite",
+    "server": "node server.js",
+    "electron:start": "electron .",
+    "electron:dev": "concurrently -k \"npm run dev\" \"npm run server\" \"wait-on tcp:5173 && npm run electron:start\"",
+    "build": "vite build",
+    "electron:build": "vite build && electron-builder",
+    "preview": "vite preview",
+    "postinstall": "electron-builder install-app-deps"
+  },
+  "dependencies": {
+    "@google/genai": "^1.30.0",
+    "@react-three/drei": "^10.7.7",
+    "@react-three/fiber": "^9.4.2",
+    "@react-three/postprocessing": "^3.0.4",
+    "@tensorflow-models/handpose": "^0.1.0",
+    "@tensorflow/tfjs": "^4.22.0",
+    "brightness": "^3.0.0",
+    "cors": "^2.8.5",
+    "date-fns": "^4.1.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "firebase": "^12.6.0",
+    "framer-motion": "^12.38.0",
+    "googleapis": "^166.0.0",
+    "js-yaml": "^4.1.1",
+    "loudness": "^0.4.2",
+    "lucide-react": "^0.554.0",
+    "mime": "^4.1.0",
+    "open": "^11.0.0",
+    "postprocessing": "^6.38.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "three": "^0.181.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "concurrently": "^9.2.1",
+    "electron": "^39.2.4",
+    "electron-builder": "^26.0.12",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0",
+    "wait-on": "^9.0.3"
+  },
+  "build": {
+    "appId": "com.dakshjain.omega",
+    "productName": "OMEGA",
+    "asar": true,
+    "directories": {
+      "buildResources": "build",
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "server.js",
+      "package.json"
+    ],
+    "mac": {
+      "hardenedRuntime": true,
+      "gatekeeperAssess": false,
+      "category": "public.app-category.utilities",
+      "target": [
+        "dmg",
+        "zip"
+      ],
+      "extendInfo": {
+        "NSLocationWhenInUseUsageDescription": "OMEGA requires location telemetry for spatial awareness.",
+        "NSCameraUsageDescription": "OMEGA requires optic access for the Biometric Liveness Vault.",
+        "NSMicrophoneUsageDescription": "OMEGA requires acoustic access for directive processing."
+      }
+    },
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "build/icon.ico",
+      "requestedExecutionLevel": "requireAdministrator"
+    },
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "category": "Utility"
+    },
+    "protocols": {
+      "name": "Omega URL Scheme",
+      "schemes": [
+        "omega"
+      ]
+    }
+  }
+}
